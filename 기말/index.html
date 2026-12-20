@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gustaf westman</title>
+   <link rel="stylesheet" href="font.css">
+<link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+</head>
+<body>
+
+
+<!-- 헤더와 네비게이션 -->
+<section>
+    <header>
+        <nav>
+            <img class="logo" src="img/logo.png" alt="로고">
+
+            <ul>
+                <a href="#link1"><li class="philosophy">Philosophy</li></a>
+                <li class="bar">•</li>
+                <a href="#color"><li class="color">Color</li></a>
+                <li class="bar">•</li>
+                <a href="#design"><li class="design">Design</li></a>
+            </ul>
+        </nav>
+    </header>
+</section>
+
+<div class="box1">
+    <img src="img/1.png" alt="">
+</div>
+
+<div class="box2">
+    <img src="img/2.png" alt="">
+    <div class="box-text">
+        Simple, playful, and bring<br>
+        joy to everyday life
+    </div>
+</div>
+
+<div class="box3">
+    <div class="box3" id="link1"></div>
+    <img src="img/3.png" alt="">
+</div>
+
+<div class="img4" id="color">
+    <img src="img/4.png" alt="color">
+
+    <div class="text5">
+        He uses bold colors and playful pastel tones to create vibrant,<br>
+        eye-catching designs.
+    </div>
+</div>
+
+<div class="img5">
+    <img src="img/5.png" alt="">
+    <div class="text6">
+        Gustaf Westman's designs use<br>
+        simple, bold shapes to create a<br>
+        distinctive visual identity.
+    </div>
+</div>
+
+<div class="img7" id="design">
+    <img src="img/7.png" alt="design">
+</div>
+
+<div class="text7">
+    About Design
+</div>
+
+<div class="text8">
+    Breaking the Ordinary<br>
+    Organic Forms
+</div>
+
+<div class="text9">
+    Art Meets<br>
+    Function
+</div>
+
+<div class="box10"></div>
+
+<div class="text11">
+    He believes that design should go beyond functionality, bringing joy, curiosity, and a sense of playfulness into everyday life.<br>
+    Through unexpected shapes, vibrant colors, and bold expressions, he transforms ordinary objects<br>
+    into playful works of art.
+</div>
+
+<div class="cont0">
+    <ul>
+        <li><img src="img/12.png"></li>
+        <li><img src="img/13.png"></li>
+        <li><img src="img/14.png"></li>
+    </ul>
+</div>
+
+</body>
+<script>
+let i = 0;
+const slideList = document.querySelector('.cont0 ul');
+
+function slide() {
+    if (i < 2) {
+        i++;
+    } else {
+        i = 0;
+    }
+    slideList.style.marginTop = (-490 * i) + 'px';
+}
+
+setInterval(slide, 5000);
+</script>
+</html>
